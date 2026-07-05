@@ -1,4 +1,4 @@
-# Aplikasi Manajemen Mahasiswa - VB6
+# Aplikasi Ketiga
 
 ## Deskripsi
 
